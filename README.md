@@ -48,6 +48,10 @@ A web application that centralizes case records, appointments, employee informat
 
 ---
 
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashvardhan-patra)
+
 <div align="center">
 
 *Learning by building — one project at a time.*
